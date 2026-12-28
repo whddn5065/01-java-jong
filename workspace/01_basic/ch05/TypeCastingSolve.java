@@ -21,6 +21,7 @@ public class TypeCastingSolve {
         int code = (int) ch; // 이 부분을 수정하세요.
         System.out.println("'A'의 코드값: " + code); // 65
 
+
     }
 }
 
