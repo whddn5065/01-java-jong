@@ -29,6 +29,5 @@ public class PrimitiveTypeSolve {
         int radius = 5;
         double area = 3.14; // 이 부분을 수정하세요.
         System.out.println(area * 5 * 5); // 78.5
-
     }
 }

@@ -24,6 +24,5 @@ public class PrimitiveTypeQuiz {
         int radius = 5;
         double area = 0.0; // 이 부분을 수정하세요.
         System.out.println("원의 넓이: " + area); // 78.5
-
     }
 }
