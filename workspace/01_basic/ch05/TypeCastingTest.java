@@ -12,5 +12,6 @@ public class TypeCastingTest {
         int p = (int) pi; // 명시적 형번환이 필요 (double -> int)
 
         System.out.println(pi + " -> " + p);
+
     }
 }

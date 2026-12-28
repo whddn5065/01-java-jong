@@ -20,6 +20,7 @@ public class TypeCastingQuiz {
         // [문제 3] 문자 'A'의 유니코드 정수값을 int 변수 code에 저장하여 출력하세요.
         int code = 0; // 이 부분을 수정하세요.
         System.out.println("'A'의 코드값: " + code); // 65
+
     }
 }
 
