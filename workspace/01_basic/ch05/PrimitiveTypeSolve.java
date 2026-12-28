@@ -7,19 +7,14 @@ public class PrimitiveTypeSolve {
         // [문제 1-1] 이름, 나이, 키, 학점, 수강 여부(true)를 알맞은 자료형의 변수로 선언하고 출력하세요.
         // 힌트: String, int, double, char, boolean
         String name = "전종우";// 이 부분을 수정하세요.
-        System.out.println(name);
 
         int age = 25; // 이 부분을 수정하세요.
-        System.out.println(age);
 
         double height = 174.5; // 이 부분을 수정하세요.
-        System.out.println(height);
 
         char grade = 'C'; // 이 부분을 수정하세요.
-        System.out.println(grade);
 
         boolean isEnrolled = true; // 이 부분을 수정하세요.
-        System.out.println(isEnrolled);
 
         System.out.println("이름: " + name + ", 나이: " + age + ", 키: " + height + ", 학점: " + grade + ", 수강 여부: " + isEnrolled);
 
