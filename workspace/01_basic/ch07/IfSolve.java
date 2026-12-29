@@ -11,7 +11,11 @@ package ch07;
 public class IfSolve {
     public static void main(String[] args) {
         int score = 51;
-        if (score >= 90 && score<=100){
+
+        if (score < 0 || score > 100) {
+            System.out.println("올바르지 않은 점수입니다.");
+
+        }else if (score >= 90 && score<=100){
             System.out.println("A");
         }else if (score >= 80 && score<=89){
             System.out.println("B");
@@ -21,8 +25,6 @@ public class IfSolve {
             System.out.println("D");
         }else if (score >= 0 && score<=59) {
             System.out.println("F");
-        }else{
-            System.out.println("올바르지 않은 점수입니다.");
         }
         // 이곳에 코드를 작성하세요.
 
