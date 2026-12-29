@@ -24,7 +24,7 @@ public class ScannerSolve {
         int totalscore = korscore + engscore;
         double avgscore = totalscore / 2.0;
 
-        System.out.printf("입력결과: - 이름: %s, 총점: %d, 평균: %.1f", name, totalscore, avgscore);
+        System.out.printf("이름: %s, 총점: %d, 평균: %.1f", name, totalscore, avgscore);
 
         // [문제 1] 사용자에게 이름(문자열), 국어 점수(정수), 영어 점수(정수)를 입력받아
         // 이름, 총점, 평균(소수 첫째 자리)을 출력하세요.
@@ -35,6 +35,7 @@ public class ScannerSolve {
         // 이곳에 코드를 작성하세요.
 
         scanner.close();
+
     }
 }
 
